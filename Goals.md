@@ -12,10 +12,15 @@ So this leaves us with, roughly, these four levels of trustworthiness:
 
 1. Everything fresh-installed from trustworthy media. Haven't done anything dangerous yet. As good as it gets.
 1. Haven't done anything abnormally dangerous. Haven't noticed any problems.
-1. Have done dangerous things, or have noticed malware-like behavior, but ran some cleaning tool. 
-1. Have done dangerous things, or have noticed malware symptoms, haven't made attempts to clean.
+1. Have noticed malware-like behavior, but ran some cleaning tool. 
+1. Have noticed malware symptoms, haven't made attempts to clean.
 
-These are all pretty loosey-goosey! Shouldn't we be able to do better?
+These are all pretty loosey-goosey! 
 
+### How can we quantify trustworthiness?
+
+Merriam-Webster [defines](http://www.merriam-webster.com/dictionary/trustworthy) _trustworthy_ thus: _able to be relied on to do or provide what is needed or right : deserving of trust_
+
+![Reputation Pie](http://www.itcookbook.net/_/rsrc/1423559710021/blog/reputationpie/reputation%20pie.PNG)
 
 
